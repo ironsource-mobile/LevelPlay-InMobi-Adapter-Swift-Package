@@ -8,7 +8,7 @@ let package = Package(
     .library(name: "InMobiAdapter", targets: ["InMobiAdapter"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/InMobi/InMobiSDK-Swift-Package", exact: "11.5.0"),
+    .package(url: "https://github.com/InMobi/InMobiSDK-Swift-Package", exact: "11.6.0"),
     .package(url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package", "9.0.0"..<"10.0.0"),
   ],
   targets: [
@@ -22,8 +22,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "InMobiAdapterSDK",
-      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/inmobi-adapter/5.11.0/ISInMobiAdapter5.11.0.zip",
-      checksum: "c1bf9f759630331e364b585fa50da92e4ccb42371304d3db99428b51f9093184"
+      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/inmobi-adapter/5.12.0/ISInMobiAdapter5.12.0.zip",
+      checksum: "3a1cd37bd67d01890230d53b6a47acb63206fbc80ef54896ea38a59695cf2df5"
     )
   ]
 )
